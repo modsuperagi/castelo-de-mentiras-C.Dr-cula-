@@ -4,3 +4,12 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/continuidade/
+  X-Robots-Tag: noindex, nofollow
+
+/continuidade/index.html
+  X-Robots-Tag: noindex, nofollow
+
+/continuidade.txt
+  X-Robots-Tag: noindex, nofollow

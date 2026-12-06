@@ -11,6 +11,7 @@ export function Rodape() {
           <li><Link href="/memoria/" className="hover:text-texto">Memória</Link></li>
           <li><Link href="/contato/" className="hover:text-texto">Contato</Link></li>
           <li><Link href="/newsletter/" className="hover:text-texto">Newsletter</Link></li>
+          <li><Link href="/continuidade/" className="text-apagado/80 hover:text-texto">continuidade</Link></li>
         </ul>
       </div>
     </footer>
